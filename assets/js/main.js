@@ -58,13 +58,13 @@
       {flow:0},
       {who:'them', text:'Pessoal, vou fechar com um fornecedor novo aqui na empresa. O contrato que ele mandou está ok?'},
       {flow:1},
-      {who:'us', text:'Manda o contrato aqui que a gente revisa antes de você assinar 👍'},
-      {who:'them', text:'Acabei de enviar 📎'},
+      {who:'us', text:'Manda o contrato aqui que a gente revisa antes de você assinar.'},
+      {who:'them', text:'Acabei de enviar o arquivo.'},
       {flow:2, num:'0428'},
       {who:'us', text:'Recebido. Vou olhar multas, prazos e garantias, que costumam ficar desequilibrados.'},
       {flow:3},
       {who:'us', text:'Perfeito. Te retorno revisado até amanhã, com os pontos de atenção destacados.'},
-      {who:'them', text:'Ok, muito obrigado! Fico no aguardo do contato de vocês 🙏'},
+      {who:'them', text:'Ok, muito obrigado! Fico no aguardo do contato de vocês.'},
       {flow:4}
     ];
 
